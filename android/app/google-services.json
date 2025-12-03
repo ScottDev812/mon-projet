@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "194589948861",
+    "project_id": "toch237",
+    "storage_bucket": "toch237.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194589948861:android:5279e61d7ddf11495430d4",
+        "android_client_info": {
+          "package_name": "com.example.toch2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5LNLCHgZRPo41ReQ6ok-5rF1sKbrvDFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
